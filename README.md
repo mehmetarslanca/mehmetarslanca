@@ -36,11 +36,11 @@ Java and Kotlin are my primary languages. I choose tools to serve the problem, n
 <tr>
 <td width="50%" valign="top">
 <img src="https://raw.githubusercontent.com/mehmetarslanca/mehmetarslanca/main/assets/projects/graft.svg" width="100%" alt="GRAFT — repository-aware inline code editor, in development" />
-<p>A VS Code inline editing tool built around <strong>Codex CLI</strong>, repository context, explicit edit scope, and developer-controlled review. Source currently private.</p>
+<p>A VS Code inline editing tool built around <strong>Codex CLI</strong>, repository context, explicit edit scope, and developer-controlled review. Public <a href="https://github.com/mehmetarslanca/GRAFT-core-showcase">JavaScript/Node.js engineering sample</a> with <a href="https://github.com/mehmetarslanca/GRAFT-core-showcase#verification">502 documented passing tests</a>. The full product repository remains private.</p>
 </td>
 <td width="50%" valign="top">
 <img src="https://raw.githubusercontent.com/mehmetarslanca/mehmetarslanca/main/assets/projects/orchestrai.svg" width="100%" alt="OrchestrAI — Java Spring Boot AI orchestration platform, archived" />
-<p>An archived but substantial architecture project: provider/model orchestration, auth, streaming, persistent state, and backend infrastructure with <strong>Java / Spring Boot</strong>. Source currently private.</p>
+<p>An archived but substantial architecture project: provider/model orchestration, auth, streaming, persistent state, and backend infrastructure with <strong>Java / Spring Boot</strong>. <a href="https://github.com/mehmetarslanca/OrchestrAI-backend-showcase">Public Java 21/Spring Boot backend sample</a>, including source and tests. The full project repository remains private.</p>
 </td>
 </tr>
 </table>
